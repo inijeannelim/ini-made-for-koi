@@ -1,0 +1,1 @@
+Open index.html. MY CV opens cv.html in a new tab. Before submitting, add cv.pdf and replace both href="cv.html" with href="cv.pdf". All displayed images are local. Typography follows The Romans system-font stack.
